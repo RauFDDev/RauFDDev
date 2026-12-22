@@ -29,6 +29,9 @@ Atualmente, estou focado em construir meus primeiros mini-projetos, montar meu p
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![APIs](https://img.shields.io/badge/APIs-005571?style=for-the-badge&logo=fastapi&logoColor=white)
 
+**Game Dev**  
+![Godot Engine](https://img.shields.io/badge/Godot%20Engine-478CBF?style=for-the-badge&logo=godot-engine&logoColor=white)
+
 ---
 
 ## 🎯 Meus Objetivos
